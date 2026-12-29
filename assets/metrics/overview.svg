@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 0 392 240" width="392" height="240" role="img">
+<title>Contributions · PAST 365 DAYS</title>
+<style>
+svg{--bg:#fff;--fg:#1f2933;--muted:#536576;--line:#d4dce3;--track:#e9eef2;--blue:#1469af;--green:#11734c;--g1:#a4e4bf;--g2:#55c687;--g3:#25a464;--g4:#087743}
+@media(prefers-color-scheme:dark){svg{--bg:#0d1117;--fg:#e6edf3;--muted:#9daebf;--line:#303c47;--track:#202b35;--blue:#6cb6ff;--green:#52d493;--g1:#144831;--g2:#197747;--g3:#26a65e;--g4:#60db93}}
+text{font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:var(--fg)}
+.head{font-size:16px;font-weight:600}.num,.big,.tag,.mono{font-family:ui-monospace,Consolas,monospace}
+.num,.big{font-size:19px;font-weight:600}.big{font-size:30px}.tag,.small{font-size:11.5px}
+.tag,.small,.muted{fill:var(--muted)}.tag{letter-spacing:.5px}.blue{fill:var(--blue)}.green{fill:var(--green)}
+.frame{fill:var(--bg);stroke:var(--line)}.rule{fill:var(--line)}.track,.g0{fill:var(--track)}
+.g1{fill:var(--g1)}.g2{fill:var(--g2)}.g3{fill:var(--g3)}.g4{fill:var(--g4)}
+</style>
+<rect x=".5" y=".5" width="383" height="239" rx="9" class="frame"/>
+<rect x="18" y="17" width="3" height="16" rx="1" class="green"/><text x="30" y="30" class="head" text-anchor="start">Contributions</text><text x="366" y="29" class="tag" text-anchor="end">PAST 365 DAYS</text>
+<rect x="18" y="46" width="348" height="1" rx="1" class="rule"/>
+<text x="18" y="86" class="big green" text-anchor="start">281</text>
+<text x="18" y="105" class="muted" text-anchor="start">Contributions</text>
+<text x="223" y="86" class="big" text-anchor="start">67</text>
+<text x="223" y="105" class="muted" text-anchor="start">Active days</text>
+<rect x="18" y="119" width="348" height="1" rx="1" class="rule"/>
+<text x="18" y="139" class="tag" text-anchor="start">ALL TIME</text>
+<text x="18" y="165" class="num" text-anchor="start">228</text>
+<text x="18" y="184" class="small" text-anchor="start">Commits</text>
+<text x="105" y="165" class="num" text-anchor="start">21</text>
+<text x="105" y="184" class="small" text-anchor="start">Pull requests</text>
+<text x="211" y="165" class="num" text-anchor="start">2</text>
+<text x="211" y="184" class="small" text-anchor="start">Issues</text>
+<text x="283" y="165" class="num" text-anchor="start">0</text>
+<text x="283" y="184" class="small" text-anchor="start">PRs reviewed</text>
+<rect x="18" y="197" width="348" height="1" rx="1" class="rule"/>
+<text x="18" y="222" class="muted" text-anchor="start">Public GitHub snapshot</text>
+<text x="366" y="222" class="mono" text-anchor="end">2026-12-28</text>
+</svg>

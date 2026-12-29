@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 0 392 240" width="392" height="240" role="img">
+<title>Push activity · PAST 30 DAYS</title>
+<style>
+svg{--bg:#fff;--fg:#1f2933;--muted:#536576;--line:#d4dce3;--track:#e9eef2;--blue:#1469af;--green:#11734c;--g1:#a4e4bf;--g2:#55c687;--g3:#25a464;--g4:#087743}
+@media(prefers-color-scheme:dark){svg{--bg:#0d1117;--fg:#e6edf3;--muted:#9daebf;--line:#303c47;--track:#202b35;--blue:#6cb6ff;--green:#52d493;--g1:#144831;--g2:#197747;--g3:#26a65e;--g4:#60db93}}
+text{font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:var(--fg)}
+.head{font-size:16px;font-weight:600}.num,.big,.tag,.mono{font-family:ui-monospace,Consolas,monospace}
+.num,.big{font-size:19px;font-weight:600}.big{font-size:30px}.tag,.small{font-size:11.5px}
+.tag,.small,.muted{fill:var(--muted)}.tag{letter-spacing:.5px}.blue{fill:var(--blue)}.green{fill:var(--green)}
+.frame{fill:var(--bg);stroke:var(--line)}.rule{fill:var(--line)}.track,.g0{fill:var(--track)}
+.g1{fill:var(--g1)}.g2{fill:var(--g2)}.g3{fill:var(--g3)}.g4{fill:var(--g4)}
+</style>
+<rect x=".5" y=".5" width="383" height="239" rx="9" class="frame"/>
+<rect x="18" y="17" width="3" height="16" rx="1" class="green"/><text x="30" y="30" class="head" text-anchor="start">Push activity</text><text x="366" y="29" class="tag" text-anchor="end">PAST 30 DAYS</text>
+<rect x="18" y="46" width="348" height="1" rx="1" class="rule"/>
+<text x="18" y="67" class="muted" text-anchor="start">Hour of day</text>
+<text x="366" y="67" class="mono blue" text-anchor="end">6 pushes</text>
+<rect x="18" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="18" y="99" width="12" height="12" rx="1" class="blue"/>
+<text x="24" y="126" class="small" text-anchor="middle">00</text>
+<rect x="33" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="47" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="62" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="76" y="76" width="12" height="35" rx="1" class="track"/>
+<text x="82" y="126" class="small" text-anchor="middle">04</text>
+<rect x="91" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="105" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="120" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="134" y="76" width="12" height="35" rx="1" class="track"/>
+<text x="140" y="126" class="small" text-anchor="middle">08</text>
+<rect x="149" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="163" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="163" y="99" width="12" height="12" rx="1" class="blue"/>
+<rect x="178" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="192" y="76" width="12" height="35" rx="1" class="track"/>
+<text x="198" y="126" class="small" text-anchor="middle">12</text>
+<rect x="207" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="221" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="236" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="250" y="76" width="12" height="35" rx="1" class="track"/>
+<text x="256" y="126" class="small" text-anchor="middle">16</text>
+<rect x="265" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="279" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="294" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="308" y="76" width="12" height="35" rx="1" class="track"/>
+<text x="314" y="126" class="small" text-anchor="middle">20</text>
+<rect x="323" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="337" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="337" y="99" width="12" height="12" rx="1" class="blue"/>
+<rect x="352" y="76" width="12" height="35" rx="1" class="track"/>
+<rect x="352" y="76" width="12" height="35" rx="1" class="blue"/>
+<text x="358" y="126" class="small" text-anchor="middle">23</text>
+<rect x="18" y="142" width="47" height="35" rx="1" class="track"/>
+<rect x="18" y="154" width="47" height="23" rx="1" class="green"/>
+<text x="42" y="192" class="small" text-anchor="middle">Mon</text>
+<rect x="68" y="142" width="47" height="35" rx="1" class="track"/>
+<text x="92" y="192" class="small" text-anchor="middle">Tue</text>
+<rect x="117" y="142" width="47" height="35" rx="1" class="track"/>
+<text x="141" y="192" class="small" text-anchor="middle">Wed</text>
+<rect x="167" y="142" width="47" height="35" rx="1" class="track"/>
+<text x="191" y="192" class="small" text-anchor="middle">Thu</text>
+<rect x="217" y="142" width="47" height="35" rx="1" class="track"/>
+<text x="241" y="192" class="small" text-anchor="middle">Fri</text>
+<rect x="267" y="142" width="47" height="35" rx="1" class="track"/>
+<rect x="267" y="165" width="47" height="12" rx="1" class="green"/>
+<text x="291" y="192" class="small" text-anchor="middle">Sat</text>
+<rect x="316" y="142" width="47" height="35" rx="1" class="track"/>
+<rect x="316" y="142" width="47" height="35" rx="1" class="green"/>
+<text x="340" y="192" class="small" text-anchor="middle">Sun</text>
+<rect x="18" y="203" width="348" height="1" rx="1" class="rule"/>
+<text x="18" y="225" class="muted" text-anchor="start">Latest public push</text>
+<text x="366" y="225" class="mono" text-anchor="end">Dec 12</text>
+</svg>

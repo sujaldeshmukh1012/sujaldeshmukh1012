@@ -1,65 +1,57 @@
-# 💫 About Me
+# Sujal Bhakare
 
-I am a Computer Science undergraduate focused on designing and building high-reliability systems at the intersection of software, hardware, and autonomy.
+**Systems engineer · Computer Science at the University at Buffalo**
 
-My work spans embedded systems, robotics, and full-stack engineering, with a strong emphasis on systems that must operate under real-world constraints such as limited power, strict latency budgets, noisy sensors, and non-ideal failure modes. I am particularly interested in how software architecture, firmware, and hardware design interact in safety-critical and performance-critical environments.
+I build the hardware and software between a sensor reading and a robot's next move. I co-founded [Dermis](https://sujalbhakare.com/work/dermis-tactile-modules/) and serve as project manager for [UB Lunabotics](https://sujalbhakare.com/work/ub-lunabotics-rover/), where I previously led hardware development.
 
-I currently serve as a hardware and embedded systems lead on the NASA Lunabotics Moon Rover team at the University at Buffalo. My work includes autonomous navigation pipelines, sensor fusion, real-time control, system integration, and custom PCB design for competition-grade robotic platforms.
+## Current engineering focus
 
-Outside of academic teams, I actively build startup-oriented hardware and AI systems, including assistive technologies, modular robotics controllers, and edge-AI devices. I approach engineering from first principles: system requirements come first, tools come second.
+I'm exploring how to keep latency predictable when data arrives faster than a system can process it. On the rover, STM32 nodes run control loops locally so each correction can happen without a round trip over CAN. In AETHER, I use simulation to test how the FPGA pipeline handles stalls across clock domains.
 
-My technical interests include robotics, embedded firmware, operating systems, edge AI, system architecture, and applied machine learning. I value rigor, clarity, and execution over novelty for its own sake.
+## Selected engineering projects
 
----
+| Project | Engineering work |
+| --- | --- |
+| **[AETHER](https://medium.com/@sujaldeshmukh1012/building-the-foundation-for-a-fpga-market-data-accelerator-37e4a7261a26)** | Designed a Verilog market-data decoder and routed a dual-clock AXI4-Stream subsystem in Vivado for a Kintex UltraScale+ FPGA. |
+| **[NASA Lunabotics](https://sujalbhakare.com/work/ub-lunabotics-rover/)** | Integrated STM32 control nodes and custom PCBs with the team's [ROS 2 workspace](https://github.com/UB-Lunabotics/ros2_ws) for autonomous navigation and excavation. |
+| **[Dermis](https://sujalbhakare.com/work/dermis-tactile-modules/)** | Building tactile tiles for robotic grippers. Firmware calibrates the magnetic sensors and translates their readings into a common data stream. |
+| **[RELAY](https://github.com/sujaldeshmukh1012/Relay)** | Designed an offline protocol for exchanging signed records over Bluetooth Low Energy. The specification covers recovery after reboots and interrupted transfers. |
+| **[HexaCore](https://sujalbhakare.com/work/hexacore/)** | A modular robotics platform built around a Raspberry Pi Compute Module 5 controller. |
 
-## 🌐 Socials
+## Engineering domains and tools
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sujal-bhakare)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sujalbhakare1012)
-[![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@sujalbhakare101205)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sujaldat@buffalo.edu)
+- **FPGA and digital logic** · Verilog, AXI4-Stream, Vivado, XSim
+- **Embedded firmware and hardware** · C, C++, STM32, ESP32, CAN, custom PCBs
+- **Robotics and autonomy** · ROS 2, Nav2, sensor fusion, real-time control
+- **Systems software** · Rust, Python, Linux, Bash, Docker, GitHub Actions
+- **Edge intelligence** · NVIDIA Jetson, CUDA, PyTorch, TensorFlow, TinyML
 
----
+## Engineering dashboard
 
-## 💻 Tech Stack
+[GitHub contributions](https://github.com/sujaldeshmukh1012) · Public repository data · Activity in New York time
 
-**Core Domains**
-- Robotics & Autonomous Systems (ROS / ROS2, navigation, sensor fusion)
-- Embedded Systems & Firmware (MCUs, SBCs, real-time control)
-- Systems & Low-Level Programming
-- Full-Stack & Backend Engineering
-- Machine Learning & Edge AI
-- DevOps & Infrastructure
+<p align="center">
+  <img src="assets/metrics/overview.svg" width="368" alt="Contribution totals, active days and development counts">
+  <img src="assets/metrics/isometric.svg" width="368" alt="Isometric calendar of daily contributions over the last year">
+</p>
+<p align="center">
+  <img src="assets/metrics/languages.svg" width="368" alt="Language distribution by bytes and primary languages of recently pushed repositories">
+  <img src="assets/metrics/activity.svg" width="368" alt="Recent public pushes by local hour and weekday">
+</p>
+<p align="center">
+  <img src="assets/metrics/history.svg" width="368" alt="Daily contribution maps for the previous two calendar years">
+  <img src="assets/metrics/repositories.svg" width="368" alt="Repository statistics, featured projects and contributions to other projects">
+</p>
 
-**Languages & Frameworks**
-JavaScript · TypeScript · Python · C/C++ · Rust · Swift · Bash · Lua · OCaml · PHP · LaTeX  
+**Featured repositories** · [RELAY](https://github.com/sujaldeshmukh1012/Relay) · [Lunabotics ROS 2](https://github.com/sujaldeshmukh1012/lunabotics_ros2) · [GuardianHAT](https://github.com/sujaldeshmukh1012/GuardianHat)
 
-**Robotics / Embedded**
-ROS · CUDA · NVIDIA Jetson · Arduino · Raspberry Pi · Custom PCBs  
+## Technical publications
 
-**Web / Backend**
-React · React Native · Angular · Django · Express · GraphQL · Socket.IO · Nginx  
+<!-- medium:start -->
+- [Building the Foundation for a FPGA Market-Data Accelerator](https://medium.com/@sujaldeshmukh1012/building-the-foundation-for-a-fpga-market-data-accelerator-37e4a7261a26) · Medium
+<!-- medium:end -->
+- [SLAM Doesn’t Tell You It’s Dying](https://www.embeddededit.com/article/slam-health-monitor-embedded-systems) · The Embedded Edit
 
-**Data / ML**
-PyTorch · TensorFlow · scikit-learn · NumPy · Pandas · SciPy · Keras · MLflow · Matplotlib · Plotly  
+## Contact
 
-**Databases / Cloud**
-PostgreSQL · MySQL · MongoDB · AWS  
-
-**Tooling / DevOps**
-Docker · Git · GitHub Actions · GitLab CI · Jest · Sentry  
-
-**Design**
-Figma · Adobe Tools  
-
----
-
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=sujaldeshmukh1012&theme=aura&include_all_commits=true&count_private=true)
-![](https://nirzak-streak-stats.vercel.app/?user=sujaldeshmukh1012&theme=aura)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sujaldeshmukh1012&theme=aura&layout=compact)
-
----
-
-![](https://visitcount.itsvg.in/api?id=sujaldeshmukh1012&icon=0&color=1)
+[Email](mailto:sujaldat@buffalo.edu) · [Portfolio](https://sujalbhakare.com/) · [LinkedIn](https://www.linkedin.com/in/sujal-bhakare) · [Medium](https://medium.com/@sujaldeshmukh1012) · [Instagram](https://www.instagram.com/sujalbhakare1012/)

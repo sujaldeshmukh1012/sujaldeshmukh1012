@@ -1,0 +1,107 @@
+name: Engineering metrics
+
+on:
+  schedule:
+    - cron: '17 9 * * *' # 04:17 EST / 05:17 EDT, 24 hours apart
+  workflow_dispatch:
+
+concurrency:
+  group: engineering-metrics
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  collect:
+    if: github.repository == 'sujaldeshmukh1012/sujaldeshmukh1012' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Require a public-only classic token
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: node .github/scripts/collect.mjs --check
+
+      - name: Gather account and plugin data on the runner
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        timeout-minutes: 15
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: sujaldeshmukh1012
+          output_action: none
+          config_output: json
+          filename: engineering.json
+          config_timezone: America/New_York
+          config_base64: 'no'
+          retries: 2
+          retries_delay: 15
+          # The collector rejects missing or failed GitHub plugins. RSS is optional.
+          plugins_errors_fatal: 'no'
+          base: activity, repositories
+          base_indepth: 'yes'
+          repositories_affiliations: owner
+          repositories_forks: 'no'
+          repositories_skipped: sujaldeshmukh1012/sujaldeshmukh1012
+          plugin_isocalendar: 'yes'
+          plugin_isocalendar_duration: full-year
+          plugin_calendar: 'yes'
+          plugin_calendar_limit: 3
+          plugin_languages: 'yes'
+          plugin_languages_sections: most-used
+          plugin_languages_indepth: 'no'
+          plugin_lines: 'yes'
+          plugin_lines_delay: 60
+          plugin_repositories: 'yes'
+          plugin_repositories_featured: Relay, lunabotics_ros2, GuardianHat
+          plugin_notable: 'yes'
+          plugin_notable_from: all
+          plugin_notable_types: commit, pull_request
+          plugin_notable_repositories: 'yes'
+          plugin_notable_self: 'no'
+          plugin_notable_indepth: 'no'
+          plugin_rss: 'yes'
+          plugin_rss_source: https://medium.com/feed/@sujaldeshmukh1012
+          plugin_rss_limit: 3
+
+      - name: Extract public counts, calendar cells and article links
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: node .github/scripts/collect.mjs "$RUNNER_TEMP/dashboard.json"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: dashboard
+          path: ${{ runner.temp }}/dashboard.json
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: collect
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: dashboard
+          path: ${{ runner.temp }}
+      - name: Render all panels before publishing a single update
+        run: |
+          node .github/scripts/render.mjs "$RUNNER_TEMP/dashboard.json"
+          git add -- README.md assets/metrics/*.svg
+          if git diff --cached --quiet; then
+            echo "No dashboard changes."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh engineering dashboard'
+          git push origin "HEAD:$GITHUB_REF"

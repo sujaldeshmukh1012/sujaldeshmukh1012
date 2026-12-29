@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 0 392 240" width="392" height="240" role="img">
+<title>Languages · BY BYTES</title>
+<style>
+svg{--bg:#fff;--fg:#1f2933;--muted:#536576;--line:#d4dce3;--track:#e9eef2;--blue:#1469af;--green:#11734c;--g1:#a4e4bf;--g2:#55c687;--g3:#25a464;--g4:#087743}
+@media(prefers-color-scheme:dark){svg{--bg:#0d1117;--fg:#e6edf3;--muted:#9daebf;--line:#303c47;--track:#202b35;--blue:#6cb6ff;--green:#52d493;--g1:#144831;--g2:#197747;--g3:#26a65e;--g4:#60db93}}
+text{font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:var(--fg)}
+.head{font-size:16px;font-weight:600}.num,.big,.tag,.mono{font-family:ui-monospace,Consolas,monospace}
+.num,.big{font-size:19px;font-weight:600}.big{font-size:30px}.tag,.small{font-size:11.5px}
+.tag,.small,.muted{fill:var(--muted)}.tag{letter-spacing:.5px}.blue{fill:var(--blue)}.green{fill:var(--green)}
+.frame{fill:var(--bg);stroke:var(--line)}.rule{fill:var(--line)}.track,.g0{fill:var(--track)}
+.g1{fill:var(--g1)}.g2{fill:var(--g2)}.g3{fill:var(--g3)}.g4{fill:var(--g4)}
+</style>
+<rect x=".5" y=".5" width="383" height="239" rx="9" class="frame"/>
+<rect x="18" y="17" width="3" height="16" rx="1" class="green"/><text x="30" y="30" class="head" text-anchor="start">Languages</text><text x="366" y="29" class="tag" text-anchor="end">BY BYTES</text>
+<rect x="18" y="46" width="348" height="1" rx="1" class="rule"/>
+<text x="18" y="69" class="" text-anchor="start">JavaScript</text>
+<rect x="136" y="60" width="165" height="8" rx="1" class="track"/>
+<rect x="136" y="60" width="105" height="8" rx="1" class="green"/>
+<text x="366" y="69" class="mono" text-anchor="end">63.5%</text>
+<text x="18" y="91" class="" text-anchor="start">CSS</text>
+<rect x="136" y="82" width="165" height="8" rx="1" class="track"/>
+<rect x="136" y="82" width="18" height="8" rx="1" class="blue"/>
+<text x="366" y="91" class="mono" text-anchor="end">10.6%</text>
+<text x="18" y="113" class="" text-anchor="start">Swift</text>
+<rect x="136" y="104" width="165" height="8" rx="1" class="track"/>
+<rect x="136" y="104" width="14" height="8" rx="1" class="blue"/>
+<text x="366" y="113" class="mono" text-anchor="end">8.5%</text>
+<text x="18" y="135" class="" text-anchor="start">Python</text>
+<rect x="136" y="126" width="165" height="8" rx="1" class="track"/>
+<rect x="136" y="126" width="8" height="8" rx="1" class="blue"/>
+<text x="366" y="135" class="mono" text-anchor="end">4.9%</text>
+<text x="18" y="157" class="" text-anchor="start">C</text>
+<rect x="136" y="148" width="165" height="8" rx="1" class="track"/>
+<rect x="136" y="148" width="5" height="8" rx="1" class="blue"/>
+<text x="366" y="157" class="mono" text-anchor="end">3.0%</text>
+<text x="18" y="179" class="" text-anchor="start">Other</text>
+<rect x="136" y="170" width="165" height="8" rx="1" class="track"/>
+<rect x="136" y="170" width="16" height="8" rx="1" class="blue"/>
+<text x="366" y="179" class="mono" text-anchor="end">9.4%</text>
+<rect x="18" y="194" width="348" height="1" rx="1" class="rule"/>
+<text x="18" y="212" class="small" text-anchor="start">Primary languages of recently pushed repositories</text>
+<text x="18" y="230" class="mono" text-anchor="start">Python  /  Swift</text>
+</svg>
