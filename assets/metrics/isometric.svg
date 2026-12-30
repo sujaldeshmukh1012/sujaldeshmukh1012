@@ -17,7 +17,7 @@ text{font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:var(-
 <path class="track" d="M351.75 98l5.5 1.9-5.5 1.9-5.5-1.9z"/>
 <path class="track" d="M346 96l5.5 1.9-5.5 1.9-5.5-1.9z"/>
 <path class="track" d="M340.25 94l5.5 1.9-5.5 1.9-5.5-1.9z"/>
-<path class="track" d="M334.5 92l5.5 1.9-5.5 1.9-5.5-1.9z"/>
+<path class="g4" d="M334.5 70l5.5 1.9-5.5 1.9-5.5-1.9zM329 71.9l5.5 1.9 5.5-1.9v22l-5.5 1.9-5.5-1.9z"/><path opacity=".2" d="M329 71.9l5.5 1.9 5.5-1.9v22l-5.5 1.9-5.5-1.9z"/>
 <path class="g2" d="M328.75 74l5.5 1.9-5.5 1.9-5.5-1.9zM323.25 75.9l5.5 1.9 5.5-1.9v16l-5.5 1.9-5.5-1.9z"/><path opacity=".2" d="M323.25 75.9l5.5 1.9 5.5-1.9v16l-5.5 1.9-5.5-1.9z"/>
 <path class="track" d="M323 88l5.5 1.9-5.5 1.9-5.5-1.9z"/>
 <path class="g1" d="M351.75 95l5.5 1.9-5.5 1.9-5.5-1.9zM346.25 96.9l5.5 1.9 5.5-1.9v7l-5.5 1.9-5.5-1.9z"/><path opacity=".2" d="M346.25 96.9l5.5 1.9 5.5-1.9v7l-5.5 1.9-5.5-1.9z"/>
