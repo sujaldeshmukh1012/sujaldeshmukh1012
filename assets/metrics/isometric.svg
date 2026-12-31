@@ -381,7 +381,7 @@ text{font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:var(-
 <path class="track" d="M52.75 202l5.5 1.9-5.5 1.9-5.5-1.9z"/>
 <path class="track" d="M47 200l5.5 1.9-5.5 1.9-5.5-1.9z"/>
 <path class="track" d="M41.25 198l5.5 1.9-5.5 1.9-5.5-1.9z"/>
-<path class="g1" d="M35.5 189l5.5 1.9-5.5 1.9-5.5-1.9zM30 190.9l5.5 1.9 5.5-1.9v7l-5.5 1.9-5.5-1.9z"/><path opacity=".2" d="M30 190.9l5.5 1.9 5.5-1.9v7l-5.5 1.9-5.5-1.9z"/>
+<path class="track" d="M35.5 196l5.5 1.9-5.5 1.9-5.5-1.9z"/>
 <path class="track" d="M29.75 194l5.5 1.9-5.5 1.9-5.5-1.9z"/>
 <path class="track" d="M24 192l5.5 1.9-5.5 1.9-5.5-1.9z"/>
 <text x="18" y="70" class="muted" text-anchor="start">Daily peak</text>
